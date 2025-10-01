@@ -1,0 +1,21 @@
+# Cloudflare Workers configuration for Go version
+name = "cf-ai-lab-go"
+main = "./main.go"
+compatibility_date = "2024-01-01"
+
+# Worker configuration
+[build]
+command = "GOOS=js GOARCH=wasm go build -o main.wasm main.go"
+
+# Bindings for Cloudflare services
+# Uncomment these when deploying to production
+
+# [[ai]]
+# binding = "AI"
+
+# [[durable_objects.bindings]]
+# name = "CHAT_STORAGE"
+# class_name = "ChatStorage"
+
+# [vars]
+# ENVIRONMENT = "production"
