@@ -1,4 +1,4 @@
-# 🚀 CF AI Lab - Go Version
+# 🚀 CF AI Lab - Go Version (work in progress)
 
 **Built for the Cloudflare Internship Application**
 
